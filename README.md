@@ -507,6 +507,14 @@ week11/
   security_kit.py        A post planted in the search results, markers, the addresses in an answer
   deadlines_server.py    MCP server from outside the course; --changed changes its tool (port 8003)
   servers.json           The three servers' addresses
+
+week12/
+  evaluation_lab.ipynb   Evaluating the course's agent: a test set, rules, a model judge, cost
+  test_set.json          The five questions of the evaluation
+  course_agent.py        The defended agent that the notebook evaluates
+
+week13/
+  jev_lab.ipynb          Decisions with Jev, a System One model: Noul, Choice, Score, a router
 ```
 
 Later weeks build on earlier ones: Week 3 reuses `week2/context_lab.py`, Week 6 cleans the
